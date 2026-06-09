@@ -1,0 +1,21 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Collection.Views.MainPage"
+             Title="Moje Kolekcje">
+    <StackLayout Padding="10">
+
+        <Button Text="Dodaj nową kolekcję" Clicked="OnAddCollection" />
+
+        <CollectionView ItemsSource="{Binding Collections}" SelectionMode="Single"
+                        SelectionChanged="OnCollectionSelected">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <StackLayout Padding="10" Margin="5" BackgroundColor="LightGray">
+                        <Label Text="{Binding Title}" FontSize="Medium" />
+                        <Label Text="{Binding Type}" FontSize="Small" TextColor="DarkGray"/>
+                    </StackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </StackLayout>
+</ContentPage>

@@ -1,0 +1,24 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Collection.Views.CollectionDetailsPage"
+             Title="{Binding Title}">
+    <StackLayout Padding="10">
+
+        <Label Text="Elementy kolekcji:" FontAttributes="Bold" />
+
+        <CollectionView ItemsSource="{Binding Items}" SelectionMode="Single"
+                        SelectionChanged="OnItemSelected">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <StackLayout Padding="10" Margin="5" BackgroundColor="LightGray">
+                        <Label Text="{Binding Name}" FontSize="Medium"/>
+                        <Label Text="{Binding Description}" FontSize="Small" TextColor="DarkGray"/>
+                    </StackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Button Text="Dodaj element" Clicked="OnAddItem" Margin="0,10,0,0"/>
+
+    </StackLayout>
+</ContentPage>

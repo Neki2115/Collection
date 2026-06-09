@@ -1,0 +1,15 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Collection.Views.AddCollectionPage"
+             Title="Nowa kolekcja">
+    <StackLayout Padding="10" Spacing="15">
+
+        <Label Text="Tytuł kolekcji:" />
+        <Entry x:Name="TitleEntry" Placeholder="Np. Książki" />
+
+        <Label Text="Typ kolekcji:" />
+        <Entry x:Name="TypeEntry" Placeholder="Np. książki, gry" />
+
+        <Button Text="Dodaj" Clicked="OnAddClicked" />
+    </StackLayout>
+</ContentPage>
